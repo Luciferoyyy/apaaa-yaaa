@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(180deg, #12092f, #35207c, #5d45d6);
+}
+
+.container {
+    position: relative;
+    text-align: center;
+    width: 90%;
+    max-width: 700px;
+    z-index: 10;
+}
+
+h1 {
+    font-family: "Dancing Script", cursive;
+    font-size: 42px;
+    color: white;
+
+    text-shadow:
+        0 0 15px #ff74ff,
+        0 0 30px #ff74ff;
+
+    margin-bottom: 30px;
+}
+
+#typing2 {
+    margin-top: 20px;
+    font-size: 34px;
+    color: #ffd6ff;
+    font-family: "Great Vibes", cursive;
+    text-shadow:
+        0 0 15px #ff7cff,
+        0 0 30px #ff7cff;
+}
+
+.end {
+    margin-top: 70px;
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: 58px;
+
+    color: #ffd6ff;
+
+    opacity: 0;
+
+    animation: showEnd 3s forwards;
+    animation-delay: 16s;
+
+    text-shadow:
+        0 0 20px #ff7cff,
+        0 0 40px #ff7cff;
+}
+
+@keyframes showEnd {
+    to {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+}
+
+.photo {
+    position: absolute;
+
+    width: 120px;
+
+    border: 3px solid white;
+
+    border-radius: 8px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+    animation: float 6s ease-in-out infinite;
+}
+
+.p1 {
+    top: 12%;
+    left: 10%;
+    transform: rotate(-12deg);
+}
+
+.p2 {
+    top: 15%;
+    right: 10%;
+    transform: rotate(10deg);
+}
+
+.p3 {
+    top: 7%;
+    left: 50%;
+    transform: translateX(-50%) rotate(-3deg);
+}
+
+.p4 {
+    bottom: 15%;
+    left: 8%;
+    transform: rotate(-8deg);
+}
+
+.p5 {
+    bottom: 8%;
+    left: 50%;
+    transform: translateX(-50%) rotate(4deg);
+}
+
+.p6 {
+    bottom: 15%;
+    right: 8%;
+    transform: rotate(8deg);
+}
+
+@keyframes float {
+    0% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -12px;
+    }
+
+    100% {
+        translate: 0 0;
+    }
+}
+
+#stars {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    box-shadow:
+        0 0 5px white,
+        0 0 10px white,
+        0 0 15px #9fdcff;
+    animation: twinkle linear infinite;
+}
+
+@keyframes twinkle {
+    0%,
+    100% {
+        opacity: 0.2;
+        transform: scale(0.8);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.4);
+    }
+}

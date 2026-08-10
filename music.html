@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Music</title>
+
+        <link rel="stylesheet" href="music.css" />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <!-- Background -->
+        <div id="stars"></div>
+        <div class="overlay"></div>
+
+        <!-- Music Player -->
+        <div class="player">
+            <div class="vinyl-area">
+                <div class="vinyl">
+                    <img src="cover.jpg" id="cover" />
+                </div>
+
+                <div class="needle"></div>
+            </div>
+
+            <p class="status">● SEKARANG LAGI MEMUTAR</p>
+
+            <h1 id="title">Anything 4 u</h1>
+
+            <h3 id="artist">LANY</h3>
+
+            <!-- Controls -->
+
+            <div class="controls">
+                <button id="prev">⏮</button>
+
+                <button id="play">▶</button>
+
+                <button id="next">⏭</button>
+            </div>
+
+            <!-- Progress -->
+
+            <div class="time">
+                <span id="current"> 0:00 </span>
+
+                <input type="range" id="progress" value="0" min="0" max="100" />
+
+                <span id="duration"> 0:00 </span>
+            </div>
+
+            <!-- Visualizer -->
+
+            <div class="visualizer">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <button id="skip">Next ➜</button>
+        </div>
+
+        <audio id="audio">
+            <source
+                src="SnapTik.Net_7550635477066435848.mp4"
+                type="audio/mpeg"
+            />
+        </audio>
+
+        <script src="music.js"></script>
+    </body>
+</html>
